@@ -33,3 +33,14 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 Braces | Aaltosulkeet | Alt Gr + `7`/`0`-merkki | `{}`
 Square brackets | Hakasulkeet | Alt Gr + `8`/`9`-merkki | `[]`
 Arch brackets | Kaari sulkeet | Shift + `8`/`9`-merkki | `()`
+
+
+> :warning: Githubin markdown ei tue ylä- ja alaindeksejä normaalilla tavalla, vaan joudumme käyttämään ##html""-tageja niiden tekemiseen.
+
+## Ala- ja yläindeksit
+Indeksiin tulevat kirjaimet ja numerot vaativat html-tagien käyttämistä. Yläindeksi (supercript) saadaan aikaiseksi </sup>avulla. Alaindeksi (subscript) taas tehdään `<sub> indeksi </sub>` merkinnällä.
+
+Esimerkiksi neliömetri on m<sup>2</sup> tai veden kemiallinen kaava H<sub>2</sub>0
+﻿
+
+![image](https://github.com/user-attachments/assets/51b4b145-5258-4f72-8fc3-3e0997d24202)
