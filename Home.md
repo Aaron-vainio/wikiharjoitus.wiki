@@ -18,3 +18,8 @@ Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta
 Delete | Korjausnäppäin |  Poistaa kirjaimen kursorin oikealta puolelta
 Space(bar) | Välilyönti | Tyhjä väli tai pelkkä aksenttimerkki
 Tabulator (tab) | sarkausnäppäin (sarkain) | tyhjää, esim 4 väliä
+Tilde | Tilde, nasaali, liudentuma | `~`-merkki
+Upper mark | Hattu | `^`-merkki
+Back tick | Accent grav | ```-merkki Markdown: koodin alku ja loppu
+Tick | Accent equ | `´`-merkki
+Slash | Kauttaviiva | 
