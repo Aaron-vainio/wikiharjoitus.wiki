@@ -15,4 +15,4 @@ Taulukot luodaan pystyviivojen `|` ja tavuviivojen `-` avulla. seuraavassa esime
 |---|---|---|
 Shift | Vaihto | Iso kirjain tai näppäinhatun ylempi merkki
 Backspace | Askelpalautin | Poistaa kirjaimen kursorin vasemmalta puolelta
-Delete | korjausnäppäin |  poistaa kirjaimen kursorin oikealta puolelta
+Delete | Korjausnäppäin |  Poistaa kirjaimen kursorin oikealta puolelta
