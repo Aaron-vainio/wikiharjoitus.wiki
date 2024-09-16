@@ -30,6 +30,6 @@ Selvitä, minkä nimisiä ovat erilaiset sulkeet (bracket) ja tee niistä tauluk
 
 | Englanti | Suomi | Näppäinkomento |
 |---|---|---|
-Braces | Aaltosulkeet | Alt Gr `7`/`0`-merkki
-Square brackets | Hakasulkeet | Alt Gr `8`/`9`-merkki
-Arch brackets | Kaari sulkeet | Shift `8`/`9`-merkki
+Braces | Aaltosulkeet | Alt Gr + `7`/`0`-merkki
+Square brackets | Hakasulkeet | Alt Gr + `8`/`9`-merkki
+Arch brackets | Kaari sulkeet | Shift + `8`/`9`-merkki
